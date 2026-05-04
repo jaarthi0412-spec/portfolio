@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Account Management | Aarthi</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: #020617;
+}
+
+nav h1 {
+  color: #38bdf8;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 3rem;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.hero p {
+  margin: 15px 0;
+  color: #cbd5f5;
+}
+
+.hero button {
+  padding: 12px 25px;
+  border: none;
+  background: #38bdf8;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* SECTION */
+section {
+  padding: 60px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+/* SERVICES */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* PRICING */
+.pricing {
+  text-align: center;
+  background: #020617;
+  border-radius: 12px;
+  padding: 40px;
+}
+
+.pricing h3 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.pricing ul {
+  list-style: none;
+  line-height: 2;
+}
+
+/* WHY */
+.why {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+}
+
+.contact button {
+  padding: 5px 10px;
+  border: none;
+  background: #38bdf8;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  margin-top: 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>Bharathi</h1>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#why">Why Me</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h2>Grow Your <span>Amazon Business</span></h2>
+    <p>Complete Amazon Account Management Services for Scaling Brands</p>
+    <button onclick="document.getElementById('contact').scrollIntoView()">Get Started</button>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Services</h2>
+  <div class="services">
+
+    <div class="card">
+      <h3>Product Listings</h3>
+      <p>Optimized listings to improve ranking and visibility.</p>
+    </div>
+
+    <div class="card">
+      <h3>Amazon Ads</h3>
+      <p>Professional PPC campaigns with low ACOS strategy.</p>
+    </div>
+
+    <div class="card">
+      <h3>A+ Content</h3>
+      <p>High-converting product pages with premium design.</p>
+    </div>
+
+    <div class="card">
+      <h3>Competitor Research</h3>
+      <p>Analyze competitors to stay ahead in the market.</p>
+    </div>
+
+    <div class="card">
+      <h3>Customer Support</h3>
+      <p>Quick response to customer queries and messages.</p>
+    </div>
+
+    <div class="card">
+      <h3>Shipment Support</h3>
+      <p>End-to-end shipment and order processing help.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <h2>Pricing</h2>
+  <div class="pricing">
+    <h3>₹10,000 / Month</h3>
+    <ul>
+      <li>✔ 30 Listings / Month</li>
+      <li>✔ 60 Ads Management</li>
+      <li>✔ Weekly Optimization Reports</li>
+      <li>✔ ACOS Below 30%</li>
+      <li>✔ A+ Content (if needed)</li>
+      <li>✔ Competitor Research</li>
+      <li>✔ Sales Monitoring</li>
+      <li>✔ Shipment Support</li>
+      <li>✔ Customer Message Replies</li>
+      <li>✔ Brand Registry</li>
+      <li>✔ Full Seller Support</li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <h2>Why Choose Me</h2>
+  <div class="why">
+
+    <div class="card">
+      <h3>Data-Driven</h3>
+      <p>Strategies based on real analytics.</p>
+    </div>
+
+    <div class="card">
+      <h3>Low ACOS Focus</h3>
+      <p>Maximize ROI with optimized ads.</p>
+    </div>
+
+    <div class="card">
+      <h3>Full Support</h3>
+      <p>End-to-end account handling.</p>
+    </div>
+
+    <div class="card">
+      <h3>Fast Response</h3>
+      <p>Quick communication and updates.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Let’s grow your Amazon business 🚀</p>
+  <p>Email: your@email.com</p>
+  <p>WhatsApp: +91 70949 09903</p>
+
+  <button onclick="alert('Thank you! I will contact you soon.')">Send Message</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Bharathi | Amazon Services</p>
+</footer>
+
+</body>
+</html>
